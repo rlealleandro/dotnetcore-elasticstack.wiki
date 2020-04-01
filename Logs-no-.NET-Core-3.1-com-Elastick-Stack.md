@@ -1,5 +1,3 @@
-# Logs no .NET Core 3.1 com Elastick Stack
-
 Exemplo de lançamento de mensagens de log com .NET Core 3.1 e Elastic Stack
 
 Para testar o projeto você precisa executar uma instância do Elastic Stack. Caso você não tenha uma máquina que já esteja rodando as ferramentas do Elastic Stack, sugiro utilizar o Docker, com Docker compose, para rodar o Logstash, o Elastic Searck e o Kinana, seguindo as instrções do repositório do Antoine Cotten.
